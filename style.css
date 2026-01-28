@@ -1,0 +1,93 @@
+body {
+    background: linear-gradient(135deg, #0f0f0f 0%, #1a1a2e 100%);
+    color: white;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.chat-container {
+    width: 450px;
+    padding: 25px;
+    background: #1c1c1c;
+    border-radius: 16px;
+    box-shadow: 0 8px 32px rgba(0,0,0,0.6);
+}
+
+h2 {
+    color: #ff69b4;
+    text-align: center;
+    margin-bottom: 4px;
+}
+
+.subtitle {
+    text-align: center;
+    font-size: 12px;
+    color: #aaa;
+    margin-bottom: 15px;
+}
+
+#chat-box {
+    height: 350px;
+    background: #121212;
+    border-radius: 10px;
+    padding: 15px;
+    overflow-y: auto;
+    border: 1px solid #333;
+}
+
+.message {
+    margin-bottom: 12px;
+}
+
+.ayla-message {
+    background: rgba(255,105,180,0.15);
+    border-left: 3px solid #ff69b4;
+    padding: 10px;
+    border-radius: 8px;
+}
+
+.emotion-info {
+    margin-top: 8px;
+    font-size: 11px;
+    background: rgba(0,0,0,0.3);
+    padding: 8px;
+    border-radius: 6px;
+}
+
+.relationship-info {
+    color: #ff69b4;
+    font-weight: bold;
+    margin: 4px 0;
+}
+
+.input-container {
+    display: flex;
+    gap: 8px;
+    margin-top: 10px;
+}
+
+input {
+    flex: 1;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #333;
+    background: #121212;
+    color: white;
+}
+
+button {
+    padding: 10px 16px;
+    border-radius: 8px;
+    background: #ff7b00;
+    border: none;
+    color: white;
+    cursor: pointer;
+}
+
+.voice-btn {
+    background: #ff69b4;
+}

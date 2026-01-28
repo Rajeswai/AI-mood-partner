@@ -1,0 +1,82 @@
+[
+    {
+        "name": "Boss",
+        "type": "boss",
+        "questions": [
+            {"question": "Is this person male or female?", "key": "gender"},
+            {"question": "Does this person call you frequently?", "key": "calls_frequently"},
+            {"question": "Does this person say things like 'finish work on time' or 'complete your tasks'?", "key": "work_related"}
+        ],
+        "indicators": {
+            "calls_frequently": true,
+            "work_related": true
+        }
+    },
+    {
+        "name": "Mother",
+        "type": "mother",
+        "questions": [
+            {"question": "Is this person male or female?", "key": "gender"},
+            {"question": "Does this person call you frequently?", "key": "calls_frequently"},
+            {"question": "Does this person ask you to eat properly, take care of yourself, or worry about your health?", "key": "caring"}
+        ],
+        "indicators": {
+            "gender": "female",
+            "calls_frequently": true,
+            "caring": true
+        }
+    },
+    {
+        "name": "Father",
+        "type": "father",
+        "questions": [
+            {"question": "Is this person male or female?", "key": "gender"},
+            {"question": "Does this person call you frequently?", "key": "calls_frequently"},
+            {"question": "Does this person give you advice about life, work, or responsibilities?", "key": "advice"}
+        ],
+        "indicators": {
+            "gender": "male",
+            "calls_frequently": true,
+            "advice": true
+        }
+    },
+    {
+        "name": "Best Friend",
+        "type": "best_friend",
+        "questions": [
+            {"question": "Is this person male or female?", "key": "gender"},
+            {"question": "Do you talk to this person regularly and share personal things?", "key": "close_relationship"},
+            {"question": "Does this person support you and understand you well?", "key": "supportive"}
+        ],
+        "indicators": {
+            "close_relationship": true,
+            "supportive": true
+        }
+    },
+    {
+        "name": "Colleague",
+        "type": "colleague",
+        "questions": [
+            {"question": "Is this person male or female?", "key": "gender"},
+            {"question": "Do you work together or discuss work-related topics?", "key": "work_together"},
+            {"question": "Is this person friendly but not too personal?", "key": "professional"}
+        ],
+        "indicators": {
+            "work_together": true,
+            "professional": true
+        }
+    },
+    {
+        "name": "Teacher",
+        "type": "teacher",
+        "questions": [
+            {"question": "Is this person male or female?", "key": "gender"},
+            {"question": "Does this person teach you or give you lessons?", "key": "teaching"},
+            {"question": "Does this person check on your progress or assignments?", "key": "checks_progress"}
+        ],
+        "indicators": {
+            "teaching": true,
+            "checks_progress": true
+        }
+    }
+]
